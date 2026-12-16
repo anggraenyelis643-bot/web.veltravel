@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesanan Saya - VelTravel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Navbar Responsif -->
+  <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="index.html" class="text-2xl font-extrabold text-sky-600 tracking-tight">
+          Vel<span class="text-amber-500">Travel</span>
+        </a>
+        <div class="hidden md:flex space-x-8 font-medium text-base">
+          <a href="index.html" class="text-slate-600 hover:text-sky-600 py-1 transition">Home</a>
+          <a href="pesanan.html" class="text-slate-600 hover:text-sky-600 py-1 transition">Pesanan</a>
+          <a href="bantuan.html" class="text-slate-600 hover:text-sky-600 py-1 transition">Bantuan</a>
+          <a href="ulasan.html" class="text-slate-600 hover:text-sky-600 py-1 transition">Ulasan</a>
+          <a href="tentang.html" class="text-slate-600 hover:text-sky-600 py-1 transition">Tentang</a>
+        </div>
+        <button id="menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-1 shadow-md">
+      <a href="index.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-sky-600">Home</a>
+      <a href="pesanan.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-sky-600">Pesanan</a>
+      <a href="bantuan.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-sky-600">Bantuan</a>
+      <a href="ulasan.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-sky-600">Ulasan</a>
+      <a href="tentang.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-sky-600">Tentang</a>
+    </div>
+  </nav>
+
+  <!-- Konten Pesanan -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <h1 class="text-xl sm:text-2xl lg:text-3xl font-bold mb-6">E-Tiket & Riwayat Pesanan</h1>
+
+    <div class="space-y-4">
+      <!-- Kartu Pesanan 1: Stack vertikal di HP, Horizontal di Tablet & Desktop -->
+      <div class="bg-white p-5 sm:p-6 rounded-xl shadow-sm border border-slate-200 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+        <div>
+          <span class="bg-emerald-100 text-emerald-700 text-xs font-bold px-2.5 py-1 rounded-full">E-Tiket Terbit</span>
+          <h2 class="text-base sm:text-lg font-bold mt-2">Jakarta (CGK) → Denpasar Bali (DPS)</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1">ID Booking: <span class="font-mono text-slate-700">VEL-982341</span> • 15 Desember 2026</p>
+        </div>
+        <button class="w-full sm:w-auto bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition text-center">
+          Lihat E-Tiket
+        </button>
+      </div>
+
+      <!-- Kartu Pesanan 2 -->
+      <div class="bg-white p-5 sm:p-6 rounded-xl shadow-sm border border-slate-200 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+        <div>
+          <span class="bg-amber-100 text-amber-700 text-xs font-bold px-2.5 py-1 rounded-full">Menunggu Pembayaran</span>
+          <h2 class="text-base sm:text-lg font-bold mt-2">Hotel Grand Velora Bandung (2 Malam)</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1">ID Booking: <span class="font-mono text-slate-700">VEL-982509</span> • Check-in 20 Desember 2026</p>
+        </div>
+        <button class="w-full sm:w-auto bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition text-center">
+          Bayar Sekarang
+        </button>
+      </div>
+
+      <div class="space-y-4">
+      <!-- Kartu Pesanan 1: Stack vertikal di HP, Horizontal di Tablet & Desktop -->
+      <div class="bg-white p-5 sm:p-6 rounded-xl shadow-sm border border-slate-200 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+        <div>
+          <span class="bg-emerald-100 text-emerald-700 text-xs font-bold px-2.5 py-1 rounded-full">E-Tiket Terbit</span>
+          <h2 class="text-base sm:text-lg font-bold mt-2">Bali → Jakarta</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1">ID Booking: <span class="font-mono text-slate-700">VEL-982341</span> • 20 Desember 2026</p>
+        </div>
+        <button class="w-full sm:w-auto bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition text-center">
+          Lihat E-Tiket
+        </button>
+      </div>
+    </div>
+  </main>
+
+   <!-- Footer Responsif -->
+  <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- Brand & Deskripsi -->
+        <div class="sm:col-span-2 lg:col-span-1">
+          <a href="index.html" class="text-2xl font-extrabold text-sky-400 tracking-tight inline-block mb-3">
+            Vel<span class="text-amber-400">Travel</span>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Platform pemesanan tiket pesawat, hotel, kereta api, dan bus travel dengan proses cepat dan transparan.
+          </p>
+        </div>
+
+        <!-- Navigasi -->
+        <div>
+          <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Navigasi</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-sky-400 transition">Home</a></li>
+            <li><a href="pesanan.html" class="hover:text-sky-400 transition">Pesanan</a></li>
+            <li><a href="bantuan.html" class="hover:text-sky-400 transition">Bantuan</a></li>
+            <li><a href="ulasan.html" class="hover:text-sky-400 transition">Ulasan</a></li>
+            <li><a href="tentang.html" class="hover:text-sky-400 transition">Tentang</a></li>
+          </ul>
+        </div>
+
+        <!-- Layanan -->
+        <div>
+          <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Layanan</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>Tiket Pesawat</li>
+            <li>Hotel & Penginapan</li>
+            <li>Bus & Travel</li>
+          </ul>
+        </div>
+
+        <!-- Kontak -->
+        <div>
+          <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Kontak Kami</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>Email: halo@veltravel.id</li>
+            <li>CS 24 Jam: +62 877 79493 454</li>
+            <li>Jakarta, Indonesia</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="border-t border-slate-800 mt-8 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+        <p>&copy; 2026 VelTravel. Hak cipta dilindungi.</p>
+        <div class="flex space-x-6">
+          <a href="bantuan.html" class="hover:text-slate-200 transition">Syarat & Ketentuan</a>
+          <a href="bantuan.html" class="hover:text-slate-200 transition">Kebijakan Privasi</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+  
+</body>
+</html>

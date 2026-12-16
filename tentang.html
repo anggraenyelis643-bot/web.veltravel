@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang-VelTravel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Navbar Responsif -->
+  <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo -->
+        <a href="index.html" class="text-2xl font-extrabold text-sky-600 tracking-tight">
+          Vel<span class="text-amber-500">Travel</span>
+        </a>
+
+<!-- Menu Tablet & Desktop -->
+    <div class="hidden md:flex space-x-8 font-medium text-base">
+      <a href="index.html" class="text-slate-600 hover:text-sky-600 py-1 transition">Home</a>
+      <a href="pesanan.html" class="text-slate-600 hover:text-sky-600 py-1 transition">Pesanan</a>
+      <a href="bantuan.html" class="text-slate-600 hover:text-sky-600 py-1 transition"">Bantuan</a>
+      <a href="ulasan.html" class="text-slate-600 hover:text-sky-600 py-1 transition"">Ulasan</a>
+      <a href="tentang.html" class="text-slate-600 hover:text-sky-600 py-1 transition"">Tentang</a>
+    </div>
+    <button id="menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-1 shadow-md">
+      <a href="index.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-sky-600">Home</a>
+      <a href="pesanan.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-sky-600">Pesanan</a>
+      <a href="bantuan.html" class="block px-3 py-2 rounded-lg bg-sky-50 text-sky-600 font-bold">Bantuan</a>
+      <a href="ulasan.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-sky-600">Ulasan</a>
+      <a href="tentang.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-50 hover:text-sky-600">Tentang</a>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <section class="bg-blue-600 text-white text-center px-6 py-16 md:py-20">
+    <h1 class="text-3xl md:text-5xl font-bold mb-4">
+      Tentang VelTravel
+    </h1>
+    <p class="text-blue-100 max-w-2xl mx-auto">
+      Mengenal lebih dekat website VelTravel dan tim yang berperan
+      dalam proses pembuatannya.
+    </p>
+  </section>
+
+  <!-- Penjelasan -->
+  <section class="max-w-5xl mx-auto px-6 py-12">
+    <div class="bg-white rounded-2xl shadow-md p-6 md:p-10">
+      <h2 class="text-2xl font-bold text-blue-600 mb-4">
+        Apa Itu VelTravel?
+      </h2>
+
+      <p class="text-gray-600 leading-relaxed text-justify">
+        VelTravel merupakan sebuah website yang dibuat untuk membantu
+        pengguna mencari informasi perjalanan dan melakukan simulasi
+        pemesanan tiket dengan tampilan yang sederhana, modern, dan
+        mudah digunakan. Website ini memiliki beberapa halaman utama
+        yang saling terhubung untuk memberikan pengalaman penggunaan
+        yang lebih praktis.
+      </p>
+    </div>
+  </section>
+
+  <!-- Tim Pembuat -->
+  <section class="max-w-5xl mx-auto px-6 pb-16">
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-3">
+      Tim Pembuat Website
+    </h2>
+
+    <p class="text-gray-500 text-center mb-8">
+      Setiap halaman memiliki tugas dan tanggung jawab masing-masing.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+      <!-- Home -->
+      <div class="bg-white rounded-2xl shadow-md p-7 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-4">🏠</div>
+        <h3 class="text-xl font-bold text-blue-600 mb-2">
+          Halaman Home
+        </h3>
+        <p class="text-gray-600 mb-4">
+          Bertugas membuat halaman utama yang berisi tampilan awal,
+          informasi layanan, dan fitur pencarian perjalanan.
+        </p>
+        <p class="font-semibold">
+          Pembuat: <span class="text-blue-600">Zahra Nur Anggraeni</span>
+        </p>
+      </div>
+
+      <!-- Pesanan -->
+      <div class="bg-white rounded-2xl shadow-md p-7 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-4">🎫</div>
+        <h3 class="text-xl font-bold text-blue-600 mb-2">
+          Halaman Pesanan
+        </h3>
+        <p class="text-gray-600 mb-4">
+          Bertugas membuat halaman yang menampilkan informasi
+          pemesanan tiket dan detail perjalanan pengguna.
+        </p>
+        <p class="font-semibold">
+          Pembuat: <span class="text-blue-600">Putri Kurnia Soleha</span>
+        </p>
+      </div>
+
+      <!-- Bantuan -->
+      <div class="bg-white rounded-2xl shadow-md p-7 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-4">💬</div>
+        <h3 class="text-xl font-bold text-blue-600 mb-2">
+          Halaman Bantuan
+        </h3>
+        <p class="text-gray-600 mb-4">
+          Bertugas membuat halaman informasi bantuan untuk menjawab
+          pertanyaan dan memberikan panduan kepada pengguna.
+        </p>
+        <p class="font-semibold">
+          Pembuat: <span class="text-blue-600">Nasyara Radifa Sabil Janah</span>
+        </p>
+      </div>
+
+      <!-- Ulasan -->
+      <div class="bg-white rounded-2xl shadow-md p-7 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-4">⭐</div>
+        <h3 class="text-xl font-bold text-blue-600 mb-2">
+          Halaman Ulasan
+        </h3>
+        <p class="text-gray-600 mb-4">
+          Bertugas membuat halaman yang berisi penilaian, komentar,
+          dan pengalaman pengguna terhadap layanan VelTravel.
+        </p>
+        <p class="font-semibold">
+          Pembuat: <span class="text-blue-600">Elis Anggraeny</span>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Responsif -->
+  <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Brand & Deskripsi -->
+        <div class="sm:col-span-2 lg:col-span-1">
+          <a href="index.html" class="text-2xl font-extrabold text-sky-400 tracking-tight inline-block mb-3">
+            Vel<span class="text-amber-400">Travel</span>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Platform pemesanan tiket pesawat, hotel, kereta api, dan bus travel dengan proses cepat dan transparan.
+          </p>
+        </div>
+
+        <!-- Navigasi -->
+        <div>
+          <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Navigasi</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-sky-400 transition">Home</a></li>
+            <li><a href="pesanan.html" class="hover:text-sky-400 transition">Pesanan</a></li>
+            <li><a href="bantuan.html" class="hover:text-sky-400 transition">Bantuan</a></li>
+            <li><a href="ulasan.html" class="hover:text-sky-400 transition">Ulasan</a></li>
+            <li><a href="tentang.html" class="hover:text-sky-400 transition">Tentang</a></li>
+          </ul>
+        </div>
+
+        <!-- Layanan -->
+        <div>
+          <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Layanan</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>Tiket Pesawat</li>
+            <li>Hotel & Penginapan</li>
+            <li>Bus & Travel</li>
+          </ul>
+        </div>
+
+        <!-- Kontak -->
+        <div>
+          <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Kontak Kami</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>Email: halo@veltravel.id</li>
+            <li>CS 24 Jam: +62 877 79493 454</li>
+            <li>Jakarta, Indonesia</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="border-t border-slate-800 mt-8 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+        <p>&copy; 2026 VelTravel. Hak cipta dilindungi.</p>
+        <div class="flex space-x-6">
+          <a href="tentang.html" class="hover:text-slate-200 transition">Syarat & Ketentuan</a>
+          <a href="tentang.html" class="hover:text-slate-200 transition">Kebijakan Privasi</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+  
+</body>
+</html>
